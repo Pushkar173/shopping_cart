@@ -1,0 +1,86 @@
+[
+    {
+        "product_id": "P101",
+        "name": "MacBook Pro M3",
+        "category": "Electronics",
+        "price": 149999.0,
+        "stock": 10
+    },
+    {
+        "product_id": "P102",
+        "name": "iPhone 15 Pro",
+        "category": "Electronics",
+        "price": 129900.0,
+        "stock": 15
+    },
+    {
+        "product_id": "P103",
+        "name": "Sony WH-1000XM5 Headphones",
+        "category": "Electronics",
+        "price": 29990.0,
+        "stock": 25
+    },
+    {
+        "product_id": "P104",
+        "name": "Logitech MX Master 3S Mouse",
+        "category": "Accessories",
+        "price": 8995.0,
+        "stock": 40
+    },
+    {
+        "product_id": "P105",
+        "name": "Mechanical RGB Keyboard",
+        "category": "Accessories",
+        "price": 4999.0,
+        "stock": 30
+    },
+    {
+        "product_id": "P106",
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "category": "Electronics",
+        "price": 45000.0,
+        "stock": 8
+    },
+    {
+        "product_id": "P107",
+        "name": "Samsung Galaxy Tab S9",
+        "category": "Electronics",
+        "price": 65000.0,
+        "stock": 12
+    },
+    {
+        "product_id": "P108",
+        "name": "USB-C Multiport Hub",
+        "category": "Accessories",
+        "price": 2499.0,
+        "stock": 50
+    },
+    {
+        "product_id": "P109",
+        "name": "Ergonomic Office Chair",
+        "category": "Furniture",
+        "price": 18500.0,
+        "stock": 5
+    },
+    {
+        "product_id": "P110",
+        "name": "Standing Desk Frame",
+        "category": "Furniture",
+        "price": 22000.0,
+        "stock": 7
+    },
+    {
+        "product_id": "P111",
+        "name": "Coffee Bean Bag 1kg",
+        "category": "Groceries",
+        "price": 1200.0,
+        "stock": 60
+    },
+    {
+        "product_id": "P112",
+        "name": "Stainless Steel Water Bottle",
+        "category": "Lifestyle",
+        "price": 850.0,
+        "stock": 100
+    }
+]
